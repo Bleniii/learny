@@ -165,7 +165,6 @@
       "kind": "detail",
       "title": "Netzcheck",
       "tagline": "Ein simples Terminal-Dashboard, das Internet-Status, Ping-Latenzen und ein RSS-Feed zeigt.",
-      "meta": "Bash · Python · SSH · Cron · RSS",
       "state": "live",
       "stateLabel": "Netzwerk und Nachrichten-Tool",
       "intro": [
