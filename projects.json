@@ -270,6 +270,7 @@
       "meta": "KI · Security · Skill",
       "state": "live",
       "stateLabel": "New release · Download",
+      "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
       "intro": [
         "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
         "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
@@ -312,6 +313,11 @@
           "label": "GitHub-Repository",
           "href": "https://github.com/bleniii/security-methodology",
           "primary": true
+        },
+        {
+          "label": "Praxisleitfaden «Sicher arbeiten mit KI» (PDF)",
+          "href": "downloads/Sicher-arbeiten-mit-Ki.pdf",
+          "download": true
         }
       ]
     },

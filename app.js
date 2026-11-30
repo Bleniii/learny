@@ -388,6 +388,7 @@ function linkRow(links) {
     a.href = l.href;
     a.rel = 'noopener';
     if (/^https?:/.test(l.href)) a.target = '_blank';
+    if (l.download) a.download = '';
     row.appendChild(a);
   });
   return row;
