@@ -241,22 +241,22 @@
       "href": "#/lernapp",
       "note": "Sechs Themen, gemischt abgefragt. Es gibt keine Datenbank, dein Lernstand bleibt in deinem Browser."
     },
-    {
-      "id": "escape-room",
+#    {
+#      "id": "escape-room",
       "kind": "detail",
       "title": "Der Schatz von Andalusien",
-      "tagline": "Ortsbasiertes Rätselspiel als Web-App: Konzept, Inhalt und Umsetzung aus einer Hand.",
+      "tagline": "Ortsbasiertes Rätselspiel als Web-App",
       "meta": "Outdoor · Rätsel · Web-App",
-      "state": "live",
+      "state": "extern",
       "stateLabel": "Outdoor-Game · Online",
       "intro": [
-        "Ein Rätselspiel für kleine Gruppen, für draussen: Fünf Stationen im Dorf, an jeder ein QR-Code, auf dem Handy ein Rätsel zur Geschichte von Andalusien und der Alhambra. Konzept, Geschichte, Rätsel und Gestaltung habe ich zusammen mit meiner Lebenspartnerin erarbeitet, die Programmierung habe ich mit KI-Unterstützung umgesetzt.",
-        "Technisch ist es eine reine Browser-App ohne Server.",
+        "Ein Rätselspiel für kleine Gruppen, für draussen: Fünf Stationen im Dorf, an jeder ein QR-Code, auf dem Handy ein Rätsel zur Geschichte von Andalusien und der Alhambra. Konzept, Geschichte, Rätsel und Gestaltung habe ich zusammen mit meiner Lebenspartnerin erarbeitet.",
+        "Technisch ist es eine reine statische Browser-App ohne Server.",
         "Es ist Free-2-Play und noch in der Testphase."
       ],
       "links": [
         {
-          "label": "Startseite des Spiels",
+          "label": "Startseite des Spiels - Testphase",
           "href": "https://andalusiangame.ch/",
           "primary": true
         }
