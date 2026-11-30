@@ -164,12 +164,12 @@
       "id": "netzcheck",
       "kind": "detail",
       "title": "Netzcheck",
-      "tagline": "Nebenprojekt for fun: Linux-Kenntnisse vertiefen und ein cooles Terminal-Dashboard bauen, das Internet-Status und Nachrichten zeigt.",
+      "tagline": "Simples Terminal-Dashboard bauen, das Internet-Status und Nachrichten zeigt.",
       "meta": "Bash · Python · SSH · Cron",
       "state": "live",
-      "stateLabel": "Nebenprojekt · Auf Anfrage",
+      "stateLabel": "Nebenprojekt · RSS · Bash",
       "intro": [
-        "Das Internet ist weg, aber wo? Am Gerät, am Router, beim Provider oder in der Zielregion? Netzcheck misst statt zu raten: Ein VPS prüft rund um die Uhr Weltregionen und die eigene Leitung, das Dashboard zeigt Verlauf und Ereignisse."
+        "Das Internet ist weg, aber wo? Am Gerät, am Router, beim Provider oder in der Zielregion? Netzcheck misst stt zu ratenta: Ein VPS prüft rund um die Uhr Weltregionen und die eigene Leitung, das Dashboard zeigt Verlauf und Ereignisse."
       ],
       "gallery": [
         {
@@ -250,7 +250,7 @@
       "state": "live",
       "stateLabel": "Outdoor-Game · Online",
       "intro": [
-        "Ein Rätselspiel für kleine Gruppen, für draussen: Fünf Stationen im Dorf, an jeder ein QR-Code, auf dem Handy ein Rätsel zur Geschichte von Andalusien und der Alhambra. Konzept, Geschichte, Rätsel und Gestaltung habe ich selbst erarbeitet, die Programmierung habe ich mit KI-Unterstützung umgesetzt.",
+        "Ein Rätselspiel für kleine Gruppen, für draussen: Fünf Stationen im Dorf, an jeder ein QR-Code, auf dem Handy ein Rätsel zur Geschichte von Andalusien und der Alhambra. Konzept, Geschichte, Rätsel und Gestaltung habe ich zusammen mit meiner Lebenspartnerin erarbeitet, die Programmierung habe ich mit KI-Unterstützung umgesetzt.",
         "Technisch ist es eine reine Browser-App ohne Server.",
         "Es ist Free-2-Play und noch in der Testphase."
       ],
@@ -326,7 +326,7 @@
       "tagline": "Ein Nachschlagewerk zu den verschiedenen muslimischen Dynastien, von der Entstehung bis hin zum Osmanischen Reich.",
       "meta": "Externe Seite",
       "state": "extern",
-      "stateLabel": "Nebenprojekt",
+      "stateLabel": "Nebenprojekt · History",
       "href": "https://nachbars-glaube.de"
     }
   ]
