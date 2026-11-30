@@ -255,7 +255,7 @@
       ],
       "links": [
         {
-          "label": "Startseite des Spiels - Testphase",
+          "label": "Startseite des Spiels ©",
           "href": "https://andalusiangame.ch/",
           "primary": true
         }
@@ -265,11 +265,11 @@
       "id": "security-methodology",
       "kind": "detail",
       "title": "Security Methodology",
-      "tagline": "Ein portabler Skill für KI-Assistenten: sicher bauen durch Beratung.",
-      "meta": "KI · Security · Skill",
+      "tagline": "Ein portabler Skill für KI-Assistenten: sicher(er) bauen durch Beratung.",
+      "meta": "KI · Security by design · Skill",
       "state": "live",
       "stateLabel": "PDF & MD-File · Download",
-      "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
+      "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher(er) arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
       "intro": [
         "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
         "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
