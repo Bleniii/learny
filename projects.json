@@ -241,8 +241,8 @@
       "href": "#/lernapp",
       "note": "Sechs Themen, gemischt abgefragt. Es gibt keine Datenbank, dein Lernstand bleibt in deinem Browser."
     },
-#    {
-#      "id": "escape-room",
+    {
+      "id": "escape-room",
       "kind": "detail",
       "title": "Der Schatz von Andalusien",
       "tagline": "Ortsbasiertes Rätselspiel als Web-App",
@@ -325,7 +325,7 @@
       "title": "Geschichte: Mittelalter im Nahen Osten",
       "tagline": "Ein Nachschlagewerk zu den verschiedenen muslimischen Dynastien, von der Entstehung bis hin zum Osmanischen Reich.",
       "meta": "Externe Seite",
-      "state": "extern",
+      "state": "live",
       "stateLabel": "Nebenprojekt · History",
       "href": "https://nachbars-glaube.de"
     }
