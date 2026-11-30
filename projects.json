@@ -27,9 +27,9 @@
       "state": "live",
       "stateLabel": "Monitoring Projekt",
       "intro": [
-        "Eine Website fällt nachts aus, der Kunde merkt es am Morgen als Erster. Genau diesen Moment soll ein Uptime-Monitor verhindern. Statt eines fertigen Tools habe ich dieses from scratch (mithilfe von KI) gebaut, nicht zum Viben, sondern um jeden Schritt zu verstehen. Vom kleinen Skript über Tests bis zum Dashboard war jedes Konzept ein Lernprozess.",
+        "Eine Website fällt nachts aus, der Kunde merkt es am Morgen als Erster. Genau diesen Moment soll ein Uptime-Monitor verhindern. Statt eines fertigen Tools habe ich dieses von 0 gebaut, es ist nicht einfach nur ein 'Vibe-Projekt'. Vom kleinen Skript, über Tests bis hin zum Dashboard war jedes Konzept, jede neue Stufe, ein Lernprozess.",
         "Im Zentrum steht monitor.py: Es läuft dauerhaft in einer Endlosschleife, liest Ziele aus targets.txt, prüft jede URL, schreibt das Ergebnis ins Log und legt Metriken ab. Danach wartet es 60 Sekunden und beginnt von vorn. Technisch ist der Code in drei Bausteine geteilt: lade_targets, pruefe_url und aktualisiere_metriken.",
-        "Der eigentliche Zweck lag aber im Weg dorthin: Tests, Container, CI/CD und Observability waren vorher nur Begriffe für mich. Dieses Projekt hat sie zu Praxis gemacht."
+        "Der eigentliche Zweck lag aber im Weg dorthin: Tests, Container, CI/CD und Observability waren vorher nur Begriffe für mich."
       ],
       "stack": [
         "Python 3.11",
@@ -164,10 +164,10 @@
       "id": "netzcheck",
       "kind": "detail",
       "title": "Netzcheck",
-      "tagline": "Simples Terminal-Dashboard bauen, das Internet-Status und Nachrichten zeigt.",
-      "meta": "Bash · Python · SSH · Cron",
+      "tagline": "Ein simples Terminal-Dashboard, das Internet-Status, Ping-Latenzen und ein RSS-Feed zeigt.",
+      "meta": "Bash · Python · SSH · Cron · RSS",
       "state": "live",
-      "stateLabel": "Nebenprojekt · RSS · Bash",
+      "stateLabel": "Netzwerk und Nachrichten-Tool",
       "intro": [
         "Das Internet ist weg, aber wo? Am Gerät, am Router, beim Provider oder in der Zielregion? Netzcheck misst stt zu ratenta: Ein VPS prüft rund um die Uhr Weltregionen und die eigene Leitung, das Dashboard zeigt Verlauf und Ereignisse."
       ],
@@ -214,7 +214,7 @@
           "note": "bash, cron, SSH und systemd-Dinge in der Praxis vertieft"
         }
       ],
-      "reflectionTitle": "Verbesserungswürdig",
+      "reflectionTitle": "Limitations & Erweiterbarkeit",
       "reflection": [
         {
           "heading": "Grenzen der Messung",
@@ -235,7 +235,7 @@
       "kind": "app",
       "title": "Learny",
       "tagline": "Das ist meine kleine Lernapp. Entstanden aus der Motivation, Menschen in meinem Umfeld den Einstieg in die Informatik zu erleichtern & dabei selbst zu lernen. Versuch es auch Du und teste dein Wissen. 😊",
-      "meta": "HTML · CSS · JavaScript",
+      "meta": "Kleine Quiz-Lernapp für IT-Fragen",
       "state": "live",
       "stateLabel": "Kleine Lern-App: Hier Starten",
       "href": "#/lernapp",
@@ -247,8 +247,8 @@
       "title": "Der Schatz von Andalusien",
       "tagline": "Ortsbasiertes Rätselspiel als Web-App",
       "meta": "Outdoor · Rätsel · Web-App",
-      "state": "extern",
-      "stateLabel": "Outdoor-Game · Online",
+      "state": "live",
+      "stateLabel": "Outdoor-Game",
       "intro": [
         "Ein Rätselspiel für kleine Gruppen, für draussen: Fünf Stationen im Dorf, an jeder ein QR-Code, auf dem Handy ein Rätsel zur Geschichte von Andalusien und der Alhambra. Konzept, Geschichte, Rätsel und Gestaltung habe ich zusammen mit meiner Lebenspartnerin erarbeitet.",
         "Technisch ist es eine reine statische Browser-App ohne Server.",
@@ -269,7 +269,7 @@
       "tagline": "Ein portabler Skill für KI-Assistenten: sicher bauen durch Beratung.",
       "meta": "KI · Security · Skill",
       "state": "live",
-      "stateLabel": "New release · Download",
+      "stateLabel": "PDF & MD-File · Download",
       "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
       "intro": [
         "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
