@@ -19,6 +19,63 @@
     }
   },
   "projects": [
+      {
+      "id": "security-methodology",
+      "kind": "detail",
+      "title": "Security Methodology",
+      "tagline": "Ein portabler Skill für KI-Assistenten: sicher(er) bauen durch Beratung.",
+      "meta": "Security by design · Skill",
+      "state": "live",
+      "stateLabel": "PDF & MD-File · Download",
+      "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher(er) arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
+      "intro": [
+        "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
+        "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
+      ],
+      "partsTitle": "Was die Methodik kann",
+      "parts": [
+        {
+          "name": "Risiko einschätzen",
+          "note": "Jede Aufgabe wird vorab als trivial, normal oder riskant eingestuft."
+        },
+        {
+          "name": "Feste Reihenfolge",
+          "note": "Sechs Schritte: erkennen, belegen, informieren, entscheiden, dokumentieren, bauen."
+        },
+        {
+          "name": "Abgestufte Reaktion",
+          "note": "Je nach Risiko: Hinweis, Warnung oder Stopp."
+        },
+        {
+          "name": "Bedarfsprofil",
+          "note": "Vor dem ersten Code steht fest, was die Lösung braucht: Pakete, Rechte, Netzwerk, Daten."
+        },
+        {
+          "name": "Vertrauen prüfen",
+          "note": "Drei Fragen pro Abhängigkeit, statt Popularität als Beleg zu nehmen."
+        },
+        {
+          "name": "Downloads und aktuelle Bedrohungen",
+          "note": "Herkunft und Signaturen prüfen; vor dem Bauen auf neue Schwachstellen und Lieferketten-Risiken achten."
+        },
+        {
+          "name": "Warnsignale",
+          "note": "Während des Bauens wird vor riskanten Schritten gewarnt, bevor sie passieren."
+        }
+      ],
+      "links": [
+        {
+          "label": "Skill ansehen: SKILL.md (GitHub)",
+          "href": "https://github.com/bleniii/security-methodology/blob/HEAD/SKILL.md",
+          "primary": true
+        },
+        {
+          "label": "Praxisleitfaden «Sicher arbeiten mit KI» (PDF)",
+          "href": "downloads/Sicher-arbeiten-mit-Ki.pdf",
+          "download": true
+        }
+      ]
+    },
     {
       "id": "uptime-monitor",
       "kind": "detail",
@@ -257,63 +314,6 @@
           "label": "Startseite des Spiels ©",
           "href": "https://andalusiangame.ch/",
           "primary": true
-        }
-      ]
-    },
-    {
-      "id": "security-methodology",
-      "kind": "detail",
-      "title": "Security Methodology",
-      "tagline": "Ein portabler Skill für KI-Assistenten: sicher(er) bauen durch Beratung.",
-      "meta": "Security by design · Skill",
-      "state": "live",
-      "stateLabel": "PDF & MD-File · Download",
-      "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher(er) arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
-      "intro": [
-        "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
-        "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
-      ],
-      "partsTitle": "Was die Methodik kann",
-      "parts": [
-        {
-          "name": "Risiko einschätzen",
-          "note": "Jede Aufgabe wird vorab als trivial, normal oder riskant eingestuft."
-        },
-        {
-          "name": "Feste Reihenfolge",
-          "note": "Sechs Schritte: erkennen, belegen, informieren, entscheiden, dokumentieren, bauen."
-        },
-        {
-          "name": "Abgestufte Reaktion",
-          "note": "Je nach Risiko: Hinweis, Warnung oder Stopp."
-        },
-        {
-          "name": "Bedarfsprofil",
-          "note": "Vor dem ersten Code steht fest, was die Lösung braucht: Pakete, Rechte, Netzwerk, Daten."
-        },
-        {
-          "name": "Vertrauen prüfen",
-          "note": "Drei Fragen pro Abhängigkeit, statt Popularität als Beleg zu nehmen."
-        },
-        {
-          "name": "Downloads und aktuelle Bedrohungen",
-          "note": "Herkunft und Signaturen prüfen; vor dem Bauen auf neue Schwachstellen und Lieferketten-Risiken achten."
-        },
-        {
-          "name": "Warnsignale",
-          "note": "Während des Bauens wird vor riskanten Schritten gewarnt, bevor sie passieren."
-        }
-      ],
-      "links": [
-        {
-          "label": "Skill ansehen: SKILL.md (GitHub)",
-          "href": "https://github.com/bleniii/security-methodology/blob/HEAD/SKILL.md",
-          "primary": true
-        },
-        {
-          "label": "Praxisleitfaden «Sicher arbeiten mit KI» (PDF)",
-          "href": "downloads/Sicher-arbeiten-mit-Ki.pdf",
-          "download": true
         }
       ]
     },
