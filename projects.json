@@ -275,37 +275,35 @@
         "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
         "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
       ],
-      "partsTitle": "Kann",
+      "partsTitle": "Was die Methodik kann",
       "parts": [
         {
-          "name": "Risikokalibrierung",
-          "note": "pro Aufgabe: Trivial / Ordinary / Risky"
+          "name": "Risiko einschätzen",
+          "note": "Jede Aufgabe wird vorab als trivial, normal oder riskant eingestuft."
         },
         {
-          "name": "Pipeline",
-          "note": "erkennen → Belege → informieren → Autor entscheidet → dokumentieren → bauen"
+          "name": "Feste Reihenfolge",
+          "note": "Sechs Schritte: erkennen, belegen, informieren, entscheiden, dokumentieren, bauen."
         },
         {
-          "name": "Stufenmodell",
-          "note": "Hinweis / Warnung / Stopp"
+          "name": "Abgestufte Reaktion",
+          "note": "Je nach Risiko: Hinweis, Warnung oder Stopp."
         },
         {
-          "name": "Fussabdruck",
-          "note": "vor dem Bauen"
+          "name": "Bedarfsprofil",
+          "note": "Vor dem ersten Code steht fest, was die Lösung braucht: Pakete, Rechte, Netzwerk, Daten."
         },
         {
-          "name": "Vertrauensfragen",
-          "note": "drei pro Dependency"
+          "name": "Vertrauen prüfen",
+          "note": "Drei Fragen pro Abhängigkeit, statt Popularität als Beleg zu nehmen."
         },
         {
-          "name": "Download-Baseline"
+          "name": "Downloads und aktuelle Bedrohungen",
+          "note": "Herkunft und Signaturen prüfen; vor dem Bauen auf neue Schwachstellen und Lieferketten-Risiken achten."
         },
         {
-          "name": "Bedrohungs-Checks",
-          "note": "0-Days, Supply Chain"
-        },
-        {
-          "name": "Richtungswarnungen und Checklisten"
+          "name": "Warnsignale",
+          "note": "Während des Bauens wird vor riskanten Schritten gewarnt, bevor sie passieren."
         }
       ],
       "links": [
