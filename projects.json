@@ -168,7 +168,7 @@
       "state": "live",
       "stateLabel": "Netzwerk und Nachrichten-Tool",
       "intro": [
-        "Das Internet ist weg, aber wo? Am Gerät, am Router, beim Provider oder in der Zielregion? Netzcheck misst stt zu ratenta: Ein VPS prüft rund um die Uhr Weltregionen und die eigene Leitung, das Dashboard zeigt Verlauf und Ereignisse."
+        "Das Internet ist weg, aber wo? Am Gerät, am Router, beim Provider oder in der Zielregion? Netzcheck kann dabei behilflich sein. Ein VPS prüft rund um die Uhr Weltregionen und die eigene Leitung, das Terminal-Dashboard zeigt Verlauf und Ereignisse."
       ],
       "gallery": [
         {
@@ -245,7 +245,6 @@
       "kind": "detail",
       "title": "Der Schatz von Andalusien",
       "tagline": "Ortsbasiertes Rätselspiel als Web-App",
-      "meta": "Outdoor · Rätsel · Web-App",
       "state": "live",
       "stateLabel": "Outdoor-Game",
       "intro": [
@@ -266,7 +265,7 @@
       "kind": "detail",
       "title": "Security Methodology",
       "tagline": "Ein portabler Skill für KI-Assistenten: sicher(er) bauen durch Beratung.",
-      "meta": "KI · Security by design · Skill",
+      "meta": "Security by design · Skill",
       "state": "live",
       "stateLabel": "PDF & MD-File · Download",
       "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher(er) arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
