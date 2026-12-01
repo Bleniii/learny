@@ -22,15 +22,15 @@
       {
       "id": "security-methodology",
       "kind": "detail",
-      "title": "Security Methodology",
+      "title": "Security by Design",
       "tagline": "Ein portabler Skill für KI-Assistenten: sicher(er) bauen durch Beratung.",
-      "meta": "Security by design · Skill",
+      "meta": "Sicher bauen mit KI · Skill",
       "state": "live",
       "stateLabel": "PDF & MD-File · Download",
       "repoNote": "Dazu gehört ein Praxisleitfaden als PDF: «Sicher(er) arbeiten mit KI», ein kompaktes Begleitdokument zur Methodik in drei Teilen: KI nutzen, mit KI bauen, Betrieb und Bewusstsein (Stand: November 2026).",
       "intro": [
         "Für alle, die mit KI bauen, installieren oder deployen und dabei sicherer arbeiten wollen.",
-        "Limitationen: Es ist eine Methodik, kein Scanner. Sie sucht nicht automatisch nach Schwachstellen, ist nur so aktuell wie die Recherche im Moment des Bauens und setzt informierte Entscheidungen des Autors voraus."
+        "Getestet wurde der Skill an fünf Tools, je zweimal gebaut: einmal ohne, einmal mit dem Skill. Es ist eine Methodik, kein Antimalware-Scanner: nur so aktuell wie die Recherche im Moment des Bauens."
       ],
       "partsTitle": "Was die Methodik kann",
       "parts": [
@@ -63,10 +63,19 @@
           "note": "Während des Bauens wird vor riskanten Schritten gewarnt, bevor sie passieren."
         }
       ],
+      "reflectionTitle": null,
+      "reflection": [
+        {
+          "heading": "Was der Praxis-Test gezeigt hat",
+          "body": [
+            "Der Skill verbessert vor allem Konfiguration und Architektur, genau die Stelle, an der KI-Apps laut Studien am häufigsten scheitern, weniger den einzelnen Code. Der Preis: deutlich mehr Aufwand, oft auch weniger Funktion. Sicherheit entsteht nicht einfach durch einen Prompt wie: «mach es sicher» sondern durch einen fortlaufenden Prozess: Sicherheitsvorgaben am Anfang, Lieferung in Etappen, laufende Überprüfung durch Menschen."
+          ]
+        }
+      ],
       "links": [
         {
           "label": "Skill ansehen: SKILL.md (GitHub)",
-          "href": "https://github.com/bleniii/security-methodology/blob/HEAD/SKILL.md",
+          "href": "https://github.com/bleniii/security-by-design/blob/HEAD/SKILL.md",
           "primary": true
         },
         {
