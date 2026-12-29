@@ -229,6 +229,50 @@ a.card { text-decoration: none; }
 }
 .stage h3 { margin: 0 0 0.2rem; color: var(--muted); }
 .stage.done h3 { color: var(--ink); }
+.stage.active .stage-n {
+  background: color-mix(in srgb, var(--amber) 45%, var(--paper));
+  border-color: var(--amber);
+}
+.stage.active h3 { color: var(--ink); }
+.stage-date {
+  display: block;
+  font: 400 0.72rem/1.4 var(--mono);
+  color: var(--muted);
+}
+
+/* Horizontale Timeline: Etappen auf einer Linie, Punkte in den Zustaenden.
+   Die Spalten teilen sich die Breite fair, nichts wird abgeschnitten. */
+.timeline { display: flex; margin: 1.4rem 0 0.5rem; }
+.tl-item {
+  flex: 1 1 0; min-width: 0; position: relative;
+  padding: 1rem 0.9rem 0 0; border-top: 2px solid var(--line);
+}
+.tl-item:last-child { border-top-color: transparent; padding-right: 0; }
+.tl-item::before {
+  content: ''; position: absolute; top: -6px; left: 0;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--paper); border: 2px solid var(--line);
+}
+.tl-item.done::before { background: var(--accent); border-color: var(--accent); }
+.tl-item.active::before {
+  background: color-mix(in srgb, var(--amber) 55%, var(--paper));
+  border-color: var(--amber);
+}
+.tl-date { font: 400 0.72rem/1.4 var(--mono); color: var(--muted); }
+.tl-item h3 { margin: 0.1rem 0 0.25rem; font-size: 0.95rem; color: var(--muted); }
+.tl-item.done h3, .tl-item.active h3 { color: var(--ink); }
+.tl-item p { margin: 0; font-size: 0.85rem; color: var(--muted); }
+
+/* Auf schmalen Bildschirmen vertikal: Linie links, Punkte darauf */
+@media (max-width: 34rem) {
+  .timeline { display: block; margin: 1.2rem 0 0.5rem; }
+  .tl-item {
+    padding: 0 0 1.1rem 1.4rem; border-top: 0;
+    border-left: 2px solid var(--line);
+  }
+  .tl-item:last-child { border-left-color: transparent; padding-bottom: 0; }
+  .tl-item::before { top: 0.15rem; left: -6px; }
+}
 .stage p { margin: 0; font-size: 0.9rem; color: var(--muted); }
 
 /* Stufe mit hinterlegtem Screenshot: sonst wäre der Link nicht erkennbar,

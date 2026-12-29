@@ -19,6 +19,34 @@
     }
   },
   "projects": [
+    {
+      "id": "rhcsa-path",
+      "kind": "detail",
+      "title": "RHCSA-Path",
+      "tagline": "Mein Weg zur Red Hat Certified System Administrator (RHCSA): ein eigenes Labor mit echtem RHEL 10, in Etappen.",
+      "meta": "RHEL 10 · EX200",
+      "state": "live",
+      "stateLabel": "Lernprojekt · Timeline",
+      "intro": [
+        "Ein Vagrant-Labor mit libvirt und echten RHEL-10.3-VMs. Gelernt wird am laufenden System: eine VM wird in einen Aufgaben-Zustand versetzt, ich löse, zum Schluss wird geprüft. Die Etappen zeigen, wo ich stehe."
+      ],
+      "stack": [
+        "Vagrant",
+        "libvirt/KVM",
+        "RHEL 10.3",
+        "Ansible (geplant)"
+      ],
+      "stagesTitle": "Etappen",
+      "timeline": true,
+      "stages": [
+        { "n": 1, "date": "Dez 2026", "state": "done", "title": "Labor aufgebaut", "note": "Vagrant + libvirt, echte RHEL-10.3-VMs." },
+        { "n": 2, "date": "Dez 2026", "state": "done", "title": "Erste Übungen", "note": "Netzwerk, Pakete, fail2ban, FTP-VM." },
+        { "n": 3, "date": "laufend", "state": "active", "title": "EX200-Objectives", "note": "SELinux, firewalld, LVM, Podman, systemd." },
+        { "n": 4, "date": "nach EX200", "state": "planned", "title": "Ansible & IaC", "note": "Setups als Playbooks ins Git-Repo." },
+        { "n": 5, "date": "danach", "state": "planned", "title": "SSSD/Realm", "note": "RHEL an ein Active Directory anbinden." }
+      ],
+      "repoNote": "Die Lab-Setups werden als Git-Repo mit ersten Ansible-Playbooks dokumentiert."
+    },
       {
       "id": "security-methodology",
       "kind": "detail",

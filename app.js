@@ -276,8 +276,10 @@ function renderService() {
 function stageStrip(stages) {
   const strip = el('div', 'bitfield bitfield-tight');
   stages.forEach(s => {
-    const bit = el('div', 'bit' + (s.done ? ' b3' : ''));
-    bit.title = 'Stufe ' + s.n + ' — ' + s.title + (s.done ? '' : ' (offen)');
+    const st = s.state || (s.done ? 'done' : 'planned');
+    const bit = el('div', 'bit' + (st === 'done' ? ' b3' : st === 'active' ? ' b2' : ''));
+    bit.title = 'Stufe ' + s.n + ' — ' + s.title
+      + (st === 'done' ? '' : st === 'active' ? ' (in Arbeit)' : ' (offen)');
     strip.appendChild(bit);
   });
   return strip;
@@ -337,18 +339,34 @@ function renderProject(id) {
   }
 
   if (p.stages) {
-    const done = p.stages.filter(s => s.done).length;
-    root.appendChild(el('h2', null, 'Stufen'));
+    const stateOf = s => s.state || (s.done ? 'done' : 'planned');
+    const done = p.stages.filter(s => stateOf(s) === 'done').length;
+    root.appendChild(el('h2', null, p.stagesTitle || 'Stufen'));
+
+    if (p.timeline) {
+      root.appendChild(el('p', 'lead', done + ' von ' + p.stages.length + ' Etappen erledigt.'));
+      const tl = el('div', 'timeline');
+      p.stages.forEach(s => {
+        const item = el('div', 'tl-item ' + stateOf(s));
+        if (s.date) item.appendChild(el('span', 'tl-date', s.date));
+        item.appendChild(el('h3', null, s.title));
+        if (s.note) item.appendChild(el('p', null, s.note));
+        tl.appendChild(item);
+      });
+      root.appendChild(tl);
+    } else {
     root.appendChild(el('p', 'lead',
       done + ' von ' + p.stages.length + ' abgeschlossen. Jede Stufe ergänzt einen Baustein.'));
     root.appendChild(stageStrip(p.stages));
 
     const ol = el('ol', 'stages');
     p.stages.forEach(s => {
-      const li = el('li', 'stage' + (s.done ? ' done' : ''));
+      const st = stateOf(s);
+      const li = el('li', 'stage' + (st === 'done' ? ' done' : st === 'active' ? ' active' : ''));
       li.appendChild(el('span', 'stage-n', String(s.n)));
       const body = el('div');
       const titel = el('h3');
+      if (s.date) titel.appendChild(el('span', 'stage-date', s.date));
       if (s.image) {
         const a = el('a', null, s.title);
         a.href = s.image;
@@ -365,6 +383,7 @@ function renderProject(id) {
       ol.appendChild(li);
     });
     root.appendChild(ol);
+    }
   }
 
   if (p.reflection) {
