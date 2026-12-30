@@ -195,9 +195,14 @@ function renderBoard() {
   /* Statuszeile wie auf einer Monitoring-Seite: aus den States gerechnet */
   const live = PROJECTS.filter(p => p.state === 'live').length;
   const status = el('p', 'board-status');
-  status.appendChild(el('span', 'dot dot-live'));
   status.appendChild(el('span', null,
     live + ' von ' + PROJECTS.length + ' Projekten live'));
+
+  /* Heartbeat wie im Server-Monitoring */
+  const hb = el('span', 'heartbeat');
+  hb.appendChild(el('span', 'hb-dot'));
+  hb.appendChild(el('span', 'hb-text', 'Connected'));
+  status.appendChild(hb);
   board.appendChild(status);
 
   PROJECTS.forEach(p => {
